@@ -7,8 +7,9 @@ Improved Hoes makes farming with hoes much quicker and easier. Each type of hoe 
 * Right click ground with hoe = till within range
 * Right click crops without hoe = harvest and replant
 * Left click crops without hoe = harvest
-* Shift = Minecraft default
-# Hoe Ranges:
+* Shift = Minecraft default  
+
+# Hoe Ranges
 * Wood - 1x1
 * Stone - 3x3
 * Iron - 5x5
