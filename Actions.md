@@ -4,6 +4,7 @@
 * Iron - 5x5
 * Gold - 5x5
 * Diamond - 7x7  
+* Netherite - 9x9
 
 ## Actions
 * Right click crops with hoe = harvest and replant within range  
